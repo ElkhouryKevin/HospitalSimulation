@@ -1,0 +1,4 @@
+simpy>=4.0
+# pygame-ce is a drop-in fork with prebuilt wheels for newer Python (e.g. 3.14).
+# If you prefer classic pygame: pip install pygame
+pygame-ce>=2.5.0
